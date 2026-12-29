@@ -1,5 +1,7 @@
 # xhs-carousel：小红书图文 Skill
 
+> **English version for Instagram and LinkedIn carousels:** [Carousel Kit](https://www.agensi.io/skills/carousel-kit-finished-instagram-linkedin-slides), free on Agensi, one-click install for Claude Code, Cursor, Codex and other agents.
+
 一个给 Claude 用的 Skill：把一篇文章、一份教程或一个选题，做成可以直接发的小红书图文笔记，包括 3:4 轮播图、标题、正文和话题。
 
 ![预览](examples/preview.jpg)
